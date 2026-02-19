@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Automator</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 0;
+      color: #4a90e2;
+    }
+
+    .button-container {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #357abd;
+    }
+
+    button:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    #stopBtn {
+      background-color: #e24a4a;
+    }
+
+    #stopBtn:hover {
+      background-color: #bd3535;
+    }
+
+    .progress-container {
+      background-color: #e0e0e0;
+      border-radius: 10px;
+      height: 20px;
+      width: 100%;
+      overflow: hidden;
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .progress-bar {
+      background-color: #4caf50;
+      height: 100%;
+      width: 0%;
+      transition: width 0.5s ease-in-out;
+    }
+
+    .time-counter {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Video Automator</h2>
+
+  <button id="completeBtn">⚡ Skip Video</button>
+  <button id="scrapeBtn" style="background-color: #9b59b6;">📥 Scrape Zee5</button>
+  <button id="stopBtn">Stop</button>
+  </div>
+
+  <div class="progress-container">
+    <div id="progressBar" class="progress-bar"></div>
+  </div>
+  <div id="timeCounter" class="time-counter">Time Saved: 00:00:00</div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
